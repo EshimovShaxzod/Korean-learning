@@ -1,0 +1,7 @@
+{
+  "name": "K-Learn: Korean Learning Platform",
+  "description": "A comprehensive Korean language learning platform featuring interactive lessons, games, practice flashcards, and progress tracking.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
